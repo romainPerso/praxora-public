@@ -4,9 +4,10 @@
 > standalone export); sites as structure + theme, applied by copy; a typed block catalogue from
 > which validation, admin forms and permissions are derived; shared records referenced by blocks;
 > versioned blocks migrated at startup; drafts and immutable published versions; tenant isolation
-> enforced by PostgreSQL row-level security; images processed once at upload.
+> enforced by PostgreSQL row-level security; images processed once at upload; content items with
+> a life of their own (news, places, products) kept apart from the page structure.
 
-_État au 12 novembre 2026. Chaque idée renvoie à une décision écrite du projet (D-xxx). Ce qui
+_État au 19 décembre 2026. Chaque idée renvoie à une décision écrite du projet (D-xxx). Ce qui
 n'est pas encore construit est signalé « à venir » et repris en fin de page._
 
 ## 1. Un seul code, deux modes
@@ -113,10 +114,11 @@ en arrière-plan dans l'application elle-même, sans service supplémentaire. _(
 - **Deux langues** dès la V1 : une adresse par langue, balises `hreflang`, sélecteur « FR / EN »
   plutôt que des drapeaux (une langue n'est pas un pays). _(D-018)_
 - **Données structurées** (schema.org) produites à partir des contenus : horaires, adresse, carte
-  du restaurant. Le client n'en écrit jamais. _(D-048)_
+  du restaurant, ou une zone desservie pour qui n'a pas de lieu à soi. Le client n'en écrit
+  jamais. _(D-048)_
 - **HTTPS automatique**, y compris quand un client branche son propre domaine : le certificat est
   délivré au premier passage, après vérification que le domaine est bien connu de la plateforme.
-  En place pour les démos ; le premier domaine de client viendra avec le premier client. _(D-043)_
+  Deux clientes ont leur propre domaine depuis décembre 2026. _(D-043)_
 - **Cartes sans traceur** : carte statique par défaut, carte interactive (fond OpenStreetMap)
   chargée seulement si le visiteur le demande. _(D-052, D-061)_
 
@@ -145,9 +147,24 @@ le contenu. _(D-085)_
 Premier usage : les sections sombres de la [démo artiste](https://artiste.praxora.fr). Les
 sections claires restent unies, comme le mur d'une galerie.
 
+## 12. Les contenus à part de la structure
+
+Avec les premières clientes, une distinction est devenue nette. D'un côté, la **structure** du
+site : ses pages, leurs sections, leurs réglages d'affichage. Elle change rarement, se prépare dans
+un brouillon et se publie en une fois. De l'autre, les **contenus qui ont une vie propre** : une
+actualité, un lieu, un produit, un avis. Ils changent souvent, se publient un par un, et
+apparaissent dans toutes les sections qui les montrent. _(D-149, D-172)_
+
+Chaque contenu est désigné par un **identifiant stable**, jamais par son nom ni par son rang : une
+prestation renommée reste la même prestation partout où elle est citée. Dans l'administration,
+chaque réglage a sa place : ce qui est propre à une section se règle dans son panneau, ce qui
+touche à l'affichage (cacher, déplacer, espacer) se règle sur la section elle-même dans l'aperçu,
+et ce qui se partage entre sections vit dans « Mes contenus ». _(D-155)_
+[Voir comment cela se traduit pour le client](administration.md#publier-sans-surprise).
+
 ## En étude, bientôt
 
-- **Administration du client** : historique et remise en ligne d'une version, traductions,
-  actualités (premier client, décembre 2026).
+- **Administration du client** : remise en ligne d'une ancienne version, traductions, et
+  événements de l'agenda dans « Mes contenus ».
 - **Paquet d'export** du mode autonome (version 1, janvier 2027).
 - **Aides IA** débranchables, coupées en mode autonome (version 1).

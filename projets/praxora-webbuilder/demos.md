@@ -8,7 +8,7 @@
 > the fictional artist, so that no real painter's work is attributed to an invented character.
 
 _Entreprises, personnes et avis fictifs ; lieux réels. Les démos ne sont pas référencées par les
-moteurs de recherche. État au 12 novembre 2026._
+moteurs de recherche. État au 19 décembre 2026._
 
 | Démo                                                 | Métier                                 | Ce qu'elle montre                                                            |
 | ---------------------------------------------------- | -------------------------------------- | ---------------------------------------------------------------------------- |
@@ -27,6 +27,11 @@ moteurs de recherche. État au 12 novembre 2026._
 | [artiste.praxora.fr](https://artiste.praxora.fr)     | peintre et sculpteur                   | mur d'œuvres filtrable, agenda des expositions, commandes, cours d'atelier   |
 
 Les trois commerces ont leur page : [Commerces : vendre sans paiement en ligne](commerces.md).
+
+Les démos servent aussi de point de départ aux sites des clients : un nouveau site reprend la démo
+de son métier, puis tout fait d'exemple y est remplacé avant publication. Les premiers sites de
+clientes en ligne sont présentés sur la page
+[Du premier appel au site en ligne](parcours-client.md#les-premiers-sites-en-ligne).
 
 ## Ce qu'il faut regarder
 

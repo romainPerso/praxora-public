@@ -16,7 +16,8 @@ Le point de départ est concret : un prospect, auto-entrepreneur, a besoin de pa
 
 ## Où en est-on
 
-**Étude** (au 31 octobre 2026), avant toute ligne de code. Elle répond à quatre questions, chacune
+**Étude en pause** (au 19 décembre 2026), avant toute ligne de code : les sites de lancement de
+praxoraXwebbuilder sont passés devant. Elle répond à quatre questions, chacune
 avec son ticket :
 
 1. **Le besoin réel** du premier client : volume, habitudes, ce qui l'agace, ce qu'il paierait.
@@ -40,6 +41,6 @@ outil existant. Recommander un outil qui existe déjà quand il convient fait pa
 
 ## En étude, bientôt
 
-- **Fin de l'étude** visée fin novembre 2026, avec la décision de développer ou non.
+- **Fin de l'étude** et décision de développer ou non : à la reprise, après le lancement des sites.
 - **Ensuite**, selon la décision : le calendrier de l'outil, ou l'accompagnement du prospect sur un
   outil existant. Aucune mise en service avant la création officielle de praxora.
