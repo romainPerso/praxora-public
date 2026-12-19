@@ -1,17 +1,20 @@
 # L'administration des clients
 
 > **In English** — The admin interface where each client manages their own website, and the
-> platform layer where I prepare sites and invite clients. Designed from user journeys and
+> platform layer where I prepare sites and follow projects. Designed from user journeys and
 > mock-ups before any code, with one promise: anyone can run their website. Desktop first for real
-> work, with a mobile core for daily tasks (answering a request, announcing a closure, marking a
-> product as sold out). Requests follow each trade's own steps. Edits are saved field by field to a
-> draft, previewed with the real site rendering, and published with a computed summary; short
-> tasks go live at once without exposing the draft. New sites start from the demo of their trade,
-> but publication is blocked while invented facts remain. Accounts exist only by invitation; the
-> platform account requires an authenticator app. Principles only: no security code is shown.
+> work, with a mobile core for daily tasks. Since December 2026 real clients use it. Their first
+> feedback reshaped it: a menu grouped by intent (daily tasks, my content, my site, with praxora),
+> one header everywhere, a full-screen workshop for the page structure, and content items (news,
+> places, products) published one by one instead of the whole site at once. The publish dialog has
+> one checkbox per change, except structural changes, which go together. New sites start from the
+> demo of their trade, but publication is blocked while invented facts remain. Principles only: no
+> security code is shown.
 
-_État au 12 novembre 2026. Les écrans décrits au présent sont en place ; le reste est repris en
-fin de page. Les exemples viennent des démos (contenus fictifs)._
+_État au 19 décembre 2026. Les écrans décrits au présent sont en place et servent à de vraies
+clientes ; le reste est repris en fin de page. Les exemples viennent des démos (contenus fictifs).
+Le parcours d'un projet, du premier appel à la mise en ligne, a sa propre page :
+[Du premier appel au site en ligne](parcours-client.md)._
 
 ## La promesse
 
@@ -38,8 +41,8 @@ En revanche, les gestes du quotidien se font entre deux clients, téléphone en 
 conçus pour le téléphone avec le même soin que les sites : répondre à une demande, faire une
 annonce, déclarer une fermeture exceptionnelle, marquer un produit épuisé.
 
-Chaque utilisateur choisit l'apparence de son administration : claire, sombre, ou celle de son
-appareil. L'aperçu du site, lui, garde toujours les couleurs du site.
+Chaque utilisateur choisit l'apparence de son administration, claire ou sombre, d'un bouton de
+l'en-tête. L'aperçu du site, lui, garde toujours les couleurs du site.
 
 ## Les demandes, avec les mots du métier
 
@@ -63,26 +66,41 @@ lieu d'un écran blanc.
 
 ## Publier sans surprise
 
-Tout ce que le client modifie va dans un **brouillon**. Le bouton « Publier », toujours visible,
-indique le nombre de modifications en attente. _(D-093)_
+Rien de ce que le client modifie n'est visible avant qu'il le décide. Mais « publier » ne veut pas
+dire la même chose partout, et c'est une vraie cliente qui me l'a appris (plus bas). Il y a
+aujourd'hui trois façons de mettre en ligne, une par espace du menu. _(D-093, D-172)_
+
+- **Au quotidien** : les gestes courts (répondre à une demande, une annonce, une fermeture
+  exceptionnelle) partent en ligne tout de suite, **sans emporter le brouillon** en cours. La
+  modification est appliquée à la fois au brouillon et à une copie de la version en ligne, qui
+  devient une nouvelle version. Un commerçant qui annonce sa fermeture du lundi ne publie pas par
+  accident la page qu'il réécrivait la veille. _(D-091)_
+- **Mes contenus** : une actualité, un lieu, un produit a **son propre bouton « Publier »**. Une
+  fois publié, il apparaît dans toutes les sections du site qui le montrent. Chaque contenu a trois
+  états : brouillon, en ligne (avec « Modifié, à publier » s'il a changé), retiré. Un contenu déjà
+  publié ne se supprime pas : on le retire, et on peut le remettre d'un clic. _(D-163)_
+- **Mon site** : la structure (pages, sections, choix d'affichage) se modifie dans l'**atelier**
+  et se publie en une fois, après un aperçu.
+
+Dans l'atelier, quelques règles tiennent depuis le début :
 
 - **L'aperçu ne ment pas.** La page du brouillon s'affiche dans un cadre, avec le vrai rendu du
   site. En mode « téléphone », le cadre a la largeur d'un téléphone : ce sont les vraies règles
   d'affichage mobiles qui s'appliquent, pas une imitation.
 - **Chaque champ s'enregistre seul**, après une courte pause de saisie. L'écran envoie l'ancienne
   et la nouvelle valeur du champ ; si quelqu'un d'autre a changé ce même champ entre-temps, rien
-  n'est écrasé et le texte saisi reste à l'écran. Deux personnes peuvent donc travailler sur le
-  même site, sur deux parties différentes, sans se gêner.
+  n'est écrasé et le texte saisi reste à l'écran.
 - **Le récapitulatif est calculé**, pas tenu à jour : c'est la différence entre le brouillon et
   la version en ligne. Une modification défaite à la main disparaît d'elle-même de la liste.
-- **On peut tout abandonner** : le brouillon reprend la version en ligne, et ce qui a été
-  abandonné reste récupérable.
-
-Les tâches courtes du téléphone ne passent pas par là. Une annonce ou une fermeture
-exceptionnelle part en ligne tout de suite, **sans emporter le brouillon** en cours : la
-modification est appliquée à la fois au brouillon et à une copie de la version en ligne, qui
-devient une nouvelle version. Un commerçant qui annonce sa fermeture du lundi ne publie pas par
-accident la page qu'il réécrivait la veille. _(D-091)_
+- **Une case par modification.** Le client peut publier une partie de son travail et garder le
+  reste en brouillon ; le bouton dit alors « Publier 3 sur 5 ». Une exception : les changements de
+  forme du site (page ajoutée ou renommée, section déplacée d'une page à l'autre) partent
+  ensemble, sous une seule case. Publiés à moitié, ils feraient disparaître une section, ou la
+  montreraient deux fois. _(D-164)_
+- **« Annuler » se fait ligne par ligne.** Le bouton global « Abandonner mes modifications » a
+  disparu : un seul clic effaçait trop de travail.
+- **Une action ne recharge que ce qu'elle change.** Pas de page blanche, pas de défilement qui
+  saute : un réglage visuel apparaît tout de suite à sa place, l'enregistrement suit. _(D-156)_
 
 ## Contenus, photos et cartes
 
@@ -101,14 +119,55 @@ accident la page qu'il réécrivait la veille. _(D-091)_
 
 Après une journée de développement, l'outil savait inviter un client, mais pas encore le créer.
 Moi qui l'utilise, je m'y perdais. J'ai donc adopté une règle simple : construire les
-écrans dans l'ordre de la vie d'un client. On crée le client avec son premier site, on prépare le
-site, on invite le client quand le site est prêt, puis on suit depuis le tableau de bord.
+écrans dans l'ordre de la vie d'un client. Depuis, cet ordre s'est allongé vers l'amont : un
+client naît avec un **projet**, et son site est créé depuis ce projet, une fois la proposition
+acceptée ([le parcours complet](parcours-client.md)).
 
-- **Un assistant de création** enchaîne le client, le métier, le modèle de pages et le style,
-  avec un aperçu en direct : la vraie page d'accueil change à chaque choix.
+- **Un assistant de création** enchaîne le métier, le modèle de pages et le style, avec un aperçu
+  en direct : la vraie page d'accueil change à chaque choix. Le site part d'une démo ou d'une page
+  blanche.
 - **Avant que le client ait un compte**, je peux préparer son site ; dès sa première connexion,
   c'est lui qui décide si je peux intervenir, et il retrouve dans l'historique ce qui a été fait.
   _(D-101)_
+
+## Une vraie cliente dans l'administration
+
+Le 9 décembre 2026, j'ai ouvert l'administration de ma première cliente, en version d'essai. Elle
+peut modifier tout ce qui existe (textes, ordre des sections et des pages, noms des pages,
+espacements), mais pas ajouter de page ni sortir du plan de son site. Ce cadre la protège d'une
+erreur qui casserait la cohérence du site, et me laisse le temps de construire ce qui manque.
+
+**Le cadre, repensé en une après-midi.** En ouvrant cet espace, je m'y suis perdu moi-même. Le haut
+du menu mélangeait trois usages : ce qu'on fait chaque jour (les demandes), ce qui fait évoluer le
+site (les pages), et ce que l'accompagnement apporte (le suivi du projet, les documents). L'en-tête
+changeait d'une page à l'autre. J'ai d'abord voulu corriger une première maquette confuse, puis
+j'ai préféré repartir de zéro, une question à la fois. _(D-157, D-172)_
+
+Le résultat :
+
+- un menu rangé par intention : **Au quotidien** (demandes, contacts, rendez-vous, ventes,
+  annonce), **Mes contenus** (actualités, lieux, produits…), **Mon site** (pages, images,
+  réglages) et **Avec praxora** (mon projet, mes documents). Une rubrique n'apparaît que si le site
+  en a l'usage : pas de « Rendez-vous » sans agenda ;
+- un en-tête identique partout, avec l'adresse du site et un bouton « Modifier mon site » en ambre,
+  couleur de chantier, qui compte les modifications à publier ;
+- un **atelier** plein écran pour la structure des pages, sans menu ni en-tête : on y entre pour
+  travailler, « Retour » ramène là d'où l'on vient.
+
+**Ses premiers retours.** Le 11 décembre, ma cliente a découvert son administration et relevé une
+quinzaine de points. Je les ai tous traités le 14, sauf quelques-uns remis à plus tard, chaque fois
+avec un parcours et une maquette validés avant le code. Trois changements en sont sortis, que je
+n'aurais pas trouvés seul :
+
+- **publier contenu par contenu**, plutôt que tout le site d'un coup (voir plus haut) ;
+- **une case par modification** dans la fenêtre « Publier » ;
+- **moins de texte à l'écran.** Les phrases d'aide sous les boutons ont disparu ; l'explication
+  d'une action va dans sa fenêtre de confirmation, le seul moment où on la lit vraiment.
+
+Les actualités ont été revues au passage : une seule date (celle qu'on lit, celle du tri, celle de
+la mise en ligne), une liste en trois groupes (à venir, en ligne, brouillons), une actualité
+épinglée en tête. Les onglets ou les filtres attendront qu'un client ait des dizaines
+d'actualités. _(D-162)_
 
 ## Partir d'une démo, sans jamais publier de faux
 
@@ -165,10 +224,10 @@ utilisateurs qui craignent déjà la technique irait contre la promesse du débu
 
 ## En étude, bientôt
 
-| Quoi                                                           | Quand (visé)              |
-| -------------------------------------------------------------- | ------------------------- |
-| Actualités, langues et traductions dans l'administration       | premier client, déc. 2026 |
-| Historique, remise en ligne d'une version, inviter un collègue | premier client, déc. 2026 |
-| Autorisation d'aide donnée par le client depuis ses réglages   | premier client, déc. 2026 |
-| Double authentification facultative pour les clients           | version 1, janv. 2027     |
-| Paquet d'export et aides IA                                    | version 1, janv. 2027     |
+| Quoi                                                                 | Quand (visé)          |
+| -------------------------------------------------------------------- | --------------------- |
+| Ajouter des pages et des sections, avec des protections              | à l'étude             |
+| Remise en ligne d'une version précédente, inviter une autre personne | plus tard             |
+| Traductions dans l'administration                                    | version 1, janv. 2027 |
+| Double authentification facultative pour les clients                 | version 1, janv. 2027 |
+| Paquet d'export et aides IA                                          | version 1, janv. 2027 |

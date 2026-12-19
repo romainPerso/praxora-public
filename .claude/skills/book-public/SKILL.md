@@ -58,7 +58,8 @@ tombe dans la liste « Jamais » de `CLAUDE.md`.
 ## 4. Relire avant la PR
 
 - Relire **tout le diff** avec la liste « Jamais » de `CLAUDE.md` : identifiants, adresses IP,
-  ports, chemins, configuration serveur, code de sécurité, noms de clients ou de personnes,
+  ports, chemins, configuration serveur, code de sécurité, noms de clients ou de personnes (sauf
+  l'exception de `CLAUDE.md` : activité et site en ligne d'une cliente, avec son accord),
   tarifs non publiés, brouillons juridiques. **Un doute = retirer**, ou demander à Romain.
 - Vérifier qu'aucune page ne promet ce qui n'est pas fait (« prévu », « en étude » quand c'est le
   cas).

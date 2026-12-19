@@ -40,7 +40,11 @@ pour ce dépôt**, et chaque extrait de code est **choisi, simplifié et relu**.
   du serveur (Caddy, Docker de production, DNS), procédures d'administration ;
 - code de sécurité tel quel : authentification, cloisonnement (requêtes et politiques exactes),
   contrôles d'accès — on en décrit le **principe**, pas l'implémentation ;
-- données ou noms de clients, prospects, personnes réelles (sauf Romain), échanges privés ;
+- données ou noms de clients, prospects, personnes réelles (sauf Romain), échanges privés.
+  **Une seule exception** (Romain, 2026-12-19) : une cliente dont le site est en ligne peut être
+  citée par le nom de son activité, son métier, sa ville et l'adresse de son site, **avec son
+  accord**, que Romain recueille avant la fusion de la PR ; jamais ses données, ses échanges, ses
+  tarifs ni une capture de son administration ;
 - tarifs, offres et éléments commerciaux non publiés sur www.praxora.fr ;
 - textes juridiques en brouillon (`docs/juridique/` du webbuilder).
 

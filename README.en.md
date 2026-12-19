@@ -37,6 +37,7 @@ English summary.
 | ↳ [Demos](projets/praxora-webbuilder/demos.md)                        | the live websites                                                  |
 | ↳ [Shops](projets/praxora-webbuilder/commerces.md)                    | selling without online payment: pickup orders, filterable shop     |
 | ↳ [Admin](projets/praxora-webbuilder/administration.md)               | the client interface: requests, editor, publishing, accounts       |
+| ↳ [Client journey](projets/praxora-webbuilder/parcours-client.md)     | from first call to live site: online acceptance, mock-up, go-live  |
 | [praxora-compta](projets/praxora-compta/)                             | bookkeeping and e-invoicing for French micro-entrepreneurs (study) |
 | [Working with AI](methode/travailler-avec-l-ia.md)                    | method, rules, limits                                              |
 | [Continuous integration and tests](methode/integration-continue.md)   | automated checks, tests, dependencies, deployment                  |
