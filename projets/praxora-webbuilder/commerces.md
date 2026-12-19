@@ -8,7 +8,7 @@
 > filtered through the URL (aisle, theme, size), so a link from the home page opens it already
 > filtered, without JavaScript. Each choice came from a remark made while testing on a phone.
 
-_État au 12 novembre 2026. Démos : [commerce.praxora.fr](https://commerce.praxora.fr) (chocolatier),
+_État au 19 décembre 2026. Démos : [commerce.praxora.fr](https://commerce.praxora.fr) (chocolatier),
 [commerce2.praxora.fr](https://commerce2.praxora.fr) (loisirs créatifs),
 [commerce3.praxora.fr](https://commerce3.praxora.fr) (seconde main). Entreprises et personnes
 fictives._
@@ -69,8 +69,10 @@ Ce que j'ai choisi, et pourquoi :
   envoyer des messages à n'importe qui. Le visiteur voit son numéro à l'écran ; le commerçant
   reçoit l'e-mail et confirme lui-même, par e-mail, SMS ou téléphone.
 
-Le paiement en ligne viendra plus tard, comme un module qu'on branche ou non, sur ces mêmes
-commandes.
+Le paiement en ligne existe depuis novembre 2026, comme un module qu'on branche ou non. Il
+sert d'abord aux bons cadeaux d'une vraie cliente (voir
+[Ce que savent faire les sites](fonctions-des-sites.md)) ; le panier de ces commandes s'y
+branchera ensuite.
 
 ## Une boutique qu'on filtre par l'adresse
 
@@ -110,7 +112,7 @@ première exécution.
 
 ## En étude, bientôt
 
-- **Paiement en ligne, créneaux de retrait et stocks**, en module facultatif (version 2, visée en
-  février 2027).
+- **Panier payé en ligne, créneaux de retrait et stocks**, sur le module de paiement déjà en
+  place (version 2, visée en février 2027).
 - **Recherche, tri et pages** pour les catalogues de plus de quelques dizaines de produits, quand
   un vrai client en aura besoin.
