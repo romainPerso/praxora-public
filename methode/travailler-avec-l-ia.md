@@ -7,9 +7,11 @@
 > secrets, no AI-generated images for real clients, legal texts reviewed by a lawyer). Mistakes
 > become rules. Since November 2026, every text written for humans (websites, leaflets, client
 > documents) goes once through a "humanizer" skill that removes AI writing tics, without changing
-> any fact.
+> any fact. Two later habits: the AI tests the admin interface it built by actually using it to
+> build a real client site, then reports what got in the way; and big audits get a second opinion
+> from another AI (ChatGPT), each critiquing the other's conclusions.
 
-_État au 12 novembre 2026._
+_État au 19 décembre 2026._
 
 ## Le principe
 
@@ -25,7 +27,7 @@ direction**, et à ce que tout reste compréhensible sans elle.
 | -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
 | `CLAUDE.md` (un par dépôt) | le contexte lu au début de chaque session : principes non négociables, méthode, pile, où trouver quoi                                          |
 | **Tickets** GitHub         | un ticket avant chaque travail, commenté au début, à la livraison et à la mise en ligne ; tout ce qui est reporté reçoit un ticket « backlog » |
-| `docs/decisions.md`        | chaque choix structurant, avec ses raisons et ce qui a été écarté (plus de 100 à ce jour)                                                      |
+| `docs/decisions.md`        | chaque choix structurant, avec ses raisons et ce qui a été écarté (180 au 19 décembre 2026)                                                    |
 | `docs/glossaire.md`        | le vocabulaire : tout nouveau concept y entre avant le code                                                                                    |
 | `docs/journal.md`          | une entrée par session, écrite pour un humain : décisions, difficultés, progrès, suite                                                         |
 | **Note de passage**        | en fin de session, dans le ticket en cours : ce qui est fait, ce qui reste, les questions                                                      |
@@ -42,6 +44,69 @@ direction**, et à ce que tout reste compréhensible sans elle.
 4. Je relis et je fusionne. Il me donne les commandes exactes pour le serveur ; c'est moi qui
    les lance.
 5. Fin de session : journal, note de passage, préparation de la suivante.
+
+## L'IA éprouve ce qu'elle a construit
+
+Le 21 novembre 2026, j'ai confié à Claude le montage du site de ma première cliente, directement
+dans l'administration qu'il venait d'écrire. Pas par la base de données : par les écrans, avec un
+navigateur, comme le ferait un utilisateur. Il devait me rendre compte de ce qui accrochait avant
+chaque étape.
+
+En deux soirées, cette façon de faire a trouvé ce que ni la relecture du code ni les tests
+automatiques n'avaient vu : une photo perdue avant qu'on ait écrit sa description, une liste qui
+se refermait toute seule, un bouton sans effet et sans message, des exemples trop liés à un seul
+métier. Chaque accroc a été corrigé le soir même, par une petite modification à part. J'ai trouvé
+la méthode plus efficace que mes propres essais : l'IA ne se lasse pas de recommencer un geste
+pour voir s'il tient.
+
+Elle est devenue une procédure écrite, appliquée après chaque évolution de l'administration :
+
+```mermaid
+flowchart LR
+    A[Construire] --> B[Utiliser pour de vrai]
+    B --> C[Noter chaque accroc]
+    C --> D[Classer]
+    D --> E[Rendre compte]
+    E --> F[Corriger]
+    F --> B
+```
+
+Chaque accroc tombe dans une des trois cases : à corriger tout de suite (une donnée perdue, une
+action sans effet), à reporter avec son ticket (un confort, un cas rare), ou à me demander (un
+choix de contenu ou de produit). Deux consignes tiennent l'ensemble. Un enregistrement se vérifie
+en rechargeant la page : le témoin « Enregistré » ne suffit pas. Et quand un manque gêne le
+montage, on corrige l'outil plutôt que de bricoler le contenu pour le masquer.
+
+## Un second regard, venu d'une autre IA
+
+Je travaille aussi avec ChatGPT, mais pas sur le code. Il n'a accès ni à GitHub ni à mes dépôts,
+et je tiens à ce que cela reste ainsi. Je lui transmets les rapports de Claude pour qu'il les
+critique, avec un regard moins technique, plus proche du métier. J'attends de lui une critique
+franche, pas une approbation de principe.
+
+Le cas le plus net est l'audit de l'intégration continue, fin novembre : Claude l'a mené en
+lecture seule, ChatGPT l'a contre-audité, et chacun a critiqué les conclusions de l'autre. Une
+piste a été abandonnée, une autre mise en réserve, et l'essentiel a été mesuré avant d'être
+construit ([le détail](integration-continue.md#auditer-la-ci-avec-un-second-avis)). La méthode de
+conception de mes écrans d'administration est née de la même façon : écrite avec ChatGPT, éprouvée
+par Claude sur de vrais écrans avant d'être adoptée.
+
+## Des maquettes fidèles au produit
+
+Fin novembre, un site monté à partir de maquettes validées par la cliente s'en éloignait trop. Les
+maquettes avaient été dessinées sans tenir compte des blocs qui existaient déjà. Ce qu'elle avait
+validé n'était pas constructible tel quel.
+
+La règle est devenue : **une maquette part du catalogue existant**. Une nouveauté reste permise
+quand elle est simple et sert tous les sites ; elle est alors marquée « nouveau, à construire » et
+reçoit son ticket avant la présentation. Après le montage, chaque page est comparée à sa maquette,
+à la même largeur d'écran. Ce travail a enrichi le catalogue de petites briques utiles à tous :
+une ambiance de section « douce », un fond à peine teinté tiré du thème ; un sujet de message
+déjà choisi quand on arrive au formulaire par un lien précis ; une icône de téléphone sur les
+boutons d'appel.
+
+Pour retoucher un écran qui existe, la maquette part d'une **capture de l'écran réel**, pas d'un
+dessin de mémoire ([voir](../projets/praxora-webbuilder/parcours-client.md#lespace-du-client)).
 
 ## Les règles qui ne se discutent pas
 
@@ -94,6 +159,11 @@ L'IA se trompe, comme un collègue. Ce qui compte, c'est qu'une erreur ne se rep
   surveillait sa consommation. Le lendemain : mesure, CI allégée, et une branche `main` que GitHub
   protège lui-même
   ([détail](integration-continue.md#une-ci-plus-sobre)).
+
+- Le 8 décembre 2026, l'audit de référencement d'un premier site client a trouvé des textes de la
+  démo de départ dans les descriptions de ses pages, lisibles par Google. Correction le matin même,
+  puis une règle de code qui rend l'erreur impossible sur tous les sites
+  ([détail](referencement.md)).
 
 Voir aussi : [intégration continue et tests](integration-continue.md),
 [gestion de projet sur GitHub](gestion-de-projet-github.md).
