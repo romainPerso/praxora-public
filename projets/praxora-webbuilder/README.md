@@ -50,7 +50,6 @@ Ce que la plateforme apportera à la version 1 (l'état actuel est détaillé pl
 | [Démos](demos.md)                       | les sites en ligne et ce que chacun montre |
 | [Commerces](commerces.md)               | vendre sans paiement en ligne              |
 | [Administration](administration.md)     | l'interface des clients et la mienne       |
-| [Parcours client](parcours-client.md)   | du premier appel au site en ligne          |
 
 ## Calendrier
 

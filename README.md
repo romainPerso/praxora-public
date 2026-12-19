@@ -37,7 +37,6 @@ exposer de sensible.
 | ↳ [Démos](projets/praxora-webbuilder/demos.md)                       | tout le monde       | les sites en ligne                                                     |
 | ↳ [Commerces](projets/praxora-webbuilder/commerces.md)               | curieux, technique  | vendre sans paiement en ligne : commande à retirer, boutique filtrable |
 | ↳ [Administration](projets/praxora-webbuilder/administration.md)     | curieux, technique  | l'interface des clients : demandes, éditeur, publication, comptes      |
-| ↳ [Parcours client](projets/praxora-webbuilder/parcours-client.md)   | curieux, managers   | du premier appel au site en ligne : proposition acceptée en ligne      |
 | [praxora-compta](projets/praxora-compta/)                            | curieux             | comptabilité et facture électronique des auto-entrepreneurs (en étude) |
 | [Travailler avec l'IA](methode/travailler-avec-l-ia.md)              | technique, managers | méthode, règles, limites                                               |
 | [Intégration continue et tests](methode/integration-continue.md)     | technique           | vérifications automatiques, tests, dépendances, mise en production     |
