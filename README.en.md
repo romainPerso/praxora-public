@@ -54,7 +54,7 @@ delivered features from work still in progress.
 ### Quality and delivery
 
 - [Continuous integration and tests](methode/integration-continue.md): automated checks,
-  tests and deployment.
+  tests and deployment; [dependency maintenance with Dependabot](methode/integration-continue.md#les-dépendances).
 - [Project management on GitHub](methode/gestion-de-projet-github.md): issues, milestones,
   priorities, decisions and pull requests.
 - [Working with AI](methode/travailler-avec-l-ia.md): rules, validation and critical review.

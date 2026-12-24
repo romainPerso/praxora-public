@@ -33,6 +33,8 @@ in France and internationally, including relocation depending on the opportunity
 - **Product design**: UX/UI, design systems, Figma, themes, user journeys, mock-ups and Scrum/Kanban.
 - **Quality and delivery**: Vitest, Playwright, GitHub Actions, code review, Docker,
   Caddy, S3 storage, backups and search engine optimisation.
+- **Dependency maintenance and security**: Dependabot, automated updates, planned major
+  version upgrades and CI/CD validation.
 - **AI-assisted engineering**: scoping, design, option analysis, development, testing,
   critical review and documentation. I remain accountable for decisions and final validation
   ([my approach](methode/travailler-avec-l-ia.md)).

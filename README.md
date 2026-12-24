@@ -54,7 +54,7 @@ distingue les fonctionnalités livrées de celles encore en préparation.
 ### Qualité et organisation
 
 - [Intégration continue et tests](methode/integration-continue.md) : vérifications, tests et
-  mise en production.
+  mise en production ; [maintenance des dépendances avec Dependabot](methode/integration-continue.md#les-dépendances).
 - [Gestion de projet sur GitHub](methode/gestion-de-projet-github.md) : tickets, jalons, priorités,
   décisions et pull requests.
 - [Travailler avec l'IA](methode/travailler-avec-l-ia.md) : règles, validations et regard critique.

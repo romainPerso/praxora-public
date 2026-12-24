@@ -39,6 +39,8 @@ l'international, avec mobilité géographique selon l'opportunité.
 - **Conception produit** : UX/UI, systèmes de design, Figma, thèmes, parcours utilisateur, maquettes, Scrum/Kanban.
 - **Qualité et production** : Vitest, Playwright, GitHub Actions, relecture de code, Docker,
   Caddy, stockage S3, sauvegardes, référencement.
+- **Maintenance et sécurité des dépendances** : Dependabot, mises à jour automatisées,
+  migrations majeures planifiées et validation par CI/CD.
 - **Ingénierie assistée par IA** : cadrage, conception, analyse d'options, développement,
   tests, revue critique et documentation. Je garde la responsabilité des choix et de la
   validation finale ([ma méthode](methode/travailler-avec-l-ia.md)).
