@@ -1,16 +1,17 @@
 # CLAUDE.md — praxora-public
 
-Contexte à lire au début de chaque session de travail avec Claude sur ce dépôt.
+Contexte à lire au début de chaque session de travail sur ce dépôt, quel que soit l'assistant.
 
 ## Le projet
 
-**praxora-public** est la vitrine publique du travail de Romain Moussac autour de praxora : un
-« book », comme celui d'un graphiste ou d'un photographe, mais pour un développeur. Il montre la
-conception, les choix techniques, des exemples de code et la méthode, à partir des projets privés.
+**praxora-public** est le book technique public de Romain Moussac, développeur full-stack senior
+à dominante front-end. Praxora est et reste l'étude de cas principale : le book explique la
+conception, les choix, les résultats et les enseignements, sans ouvrir les dépôts privés.
+Adelarts peut constituer une seconde étude de cas, en distinguant expérimentation et livraison.
 
-- **Public visé** : entreprises et recruteurs (éditeurs de logiciels, ESN, en Aveyron ou à
-  distance), prospects curieux de la technique. Un lecteur pressé doit comprendre en deux minutes
-  qui est Romain et ce qu'il sait faire ; un lecteur technique doit pouvoir creuser.
+- **Public visé** : recruteurs, responsables techniques et entreprises, en France ou à
+  l'international (salariat et missions freelance), et prospects curieux de la technique.
+  Un lecteur pressé doit comprendre en deux minutes qui est Romain et ce qu'il sait faire ; un lecteur technique doit pouvoir creuser.
 - **Dépôt public** : tout ce qui est poussé ici est visible de tous, pour toujours (l'historique
   git garde ce qu'on supprime). Dans le doute, on ne publie pas.
 - Évolue **en parallèle** des projets privés : on y reporte ce qui mérite d'être montré, quand
@@ -18,7 +19,8 @@ conception, les choix techniques, des exemples de code et la méthode, à partir
 
 ## Langue et format (choix de Romain, 2026-10-31)
 
-- Contenu en **français**. Accueil (`README.en.md`) et résumé de chaque page aussi en **anglais**.
+- Contenu en **français**. Accueil (`README.en.md`), profil (`profil.en.md`) et résumé de chaque
+  étude de cas aussi en **anglais**. Maintenir les deux accueils et les deux profils cohérents.
 - **Markdown lisible directement sur GitHub** : titres courts, paragraphes brefs, tableaux, schémas
   Mermaid (GitHub les affiche). Un petit site GitHub Pages viendra plus tard (ticket).
 - **Le fait et le prévu** (choix de Romain, 2026-10-31) : le présent est réservé à ce qui existe
@@ -57,6 +59,9 @@ pour ce dépôt**, et chaque extrait de code est **choisi, simplifié et relu**.
 - démos publiques (`*.praxora.fr`) et le site www.praxora.fr ;
 - captures d'écran des démos (contenus fictifs).
 
+Aucun nouvel extrait de code issu d'un dépôt privé sans accord explicite de Romain. Les exemples
+publics déjà relus restent accessibles.
+
 **Avant chaque PR** : relire le diff avec la liste « Jamais » ci-dessus ; un doute = retirer, ou
 demander à Romain. Romain relit et fusionne lui-même chaque PR.
 
@@ -75,7 +80,7 @@ Chaque page indique **à quelle date** elle reflète le projet (« État au … 
 | Dossier ou fichier          | Contenu                                                                            |
 | --------------------------- | ---------------------------------------------------------------------------------- |
 | `README.md`, `README.en.md` | Accueil (français, anglais)                                                        |
-| `profil.md`                 | Parcours, compétences, façon de travailler                                         |
+| `profil.md`, `profil.en.md` | Parcours, compétences, façon de travailler                                         |
 | `praxora/`                  | L'entreprise et l'écosystème de projets                                            |
 | `projets/<projet>/`         | Une étude de cas par projet : présentation, conception, choix techniques, exemples |
 | `methode/`                  | Méthode transverse : IA, qualité, sécurité et RGPD                                 |
@@ -92,6 +97,10 @@ Comme dans les projets privés, Claude **propose** une nouvelle skill quand une 
 et ne la crée qu'après l'accord de Romain.
 
 ## Méthode
+
+- Claude reste le référent technique des projets. ChatGPT peut préparer des propositions
+  éditoriales et des PR dans ce book public. Les mêmes règles de confidentialité et de validation
+  s'appliquent aux deux assistants.
 
 - Même méthode que les projets privés : **un ticket** (issue de ce dépôt) avant chaque travail,
   commenté au début et à la livraison ; **une PR par lot cohérent**, fusionnée par Romain ; une PR
