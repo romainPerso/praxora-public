@@ -1,68 +1,94 @@
-# Romain Moussac — the praxora portfolio
+# Romain Moussac — Praxora-public
 
 _[Version française](README.md)_
 
-Full-stack developer and UX/UI designer for 25 years, I am building **praxora**, a small digital
-tools company based in Aveyron, France. This repository is my **portfolio**: it shows how I
-design, what I choose and why, and what my code looks like, drawn from real projects.
+Senior full-stack developer with a front-end focus and around 25 years of experience.
+I design and build web applications end to end, with particular attention to UX/UI, software
+quality, testing and long-term product evolution.
 
-The projects themselves are private; what you read here was written to be read, and reviewed so
-that nothing sensitive is exposed. Pages are written in French; each one starts with a short
-English summary.
+This technical portfolio complements my professional background. **Praxora is the main case
+study**: I explain the problems I encountered, the choices I made and their results.
+Development repositories remain private; this portfolio shares lessons learned and selected
+examples, not the product's source code.
 
-## In two minutes
+## Start here
 
-- **What I do**: complete web applications, from interface design to production — TypeScript,
-  React / Next.js, Node.js, PostgreSQL, Docker.
-- **What I am building now**: [praxoraXwebbuilder](projets/praxora-webbuilder/), a platform that
-  builds and manages showcase websites for freelancers and small businesses. The first client
-  sites went live in December 2026, on their own domains, managed by the clients in their
-  [admin](projets/praxora-webbuilder/administration.md), with online payment and booking. The
-  full site export (so that each client stays the owner of their site) comes with version 1.
-- **How I work**: written, reasoned decisions, a ticket for everything, automated tests, and an
-  AI (Claude) used as an architect colleague within explicit rules — see
-  [Working with AI](methode/travailler-avec-l-ia.md) (in French).
-- **Online**: [thirteen demo websites](projets/praxora-webbuilder/demos.md) built with the platform,
-  and [www.praxora.fr](https://www.praxora.fr).
+- [My profile](profil.en.md): experience, skills and availability.
+- [Praxora — main case study](projets/praxora-webbuilder/): from design to production of a
+  modular web platform for independent professionals, tradespeople and small businesses.
+- [Live demo sites](projets/praxora-webbuilder/demos.md): explore the result.
+- [Working with AI](methode/travailler-avec-l-ia.md): how I integrate AI into a disciplined
+  engineering process while retaining responsibility for decisions.
 
-## Contents
+## Praxora: from a need to a product
 
-| Page                                                                  | Summary                                                            |
-| --------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| [Profile](profil.md)                                                  | background, skills, what I am looking for                          |
-| [praxora](praxora/)                                                   | the company, its principles, its projects                          |
-| ↳ [Brand](praxora/marque.md)                                          | the name, the logo and how it was drawn                            |
-| [praxoraXwebbuilder](projets/praxora-webbuilder/)                     | the main case study                                                |
-| ↳ [Design](projets/praxora-webbuilder/conception.md)                  | blocks, records, themes, tenant isolation, export                  |
-| ↳ [Technical choices](projets/praxora-webbuilder/choix-techniques.md) | the stack, what was ruled out and why                              |
-| ↳ [Code samples](projets/praxora-webbuilder/exemples/)                | commented excerpts                                                 |
-| ↳ [Demos](projets/praxora-webbuilder/demos.md)                        | the live websites                                                  |
-| ↳ [Shops](projets/praxora-webbuilder/commerces.md)                    | selling without online payment: pickup orders, filterable shop     |
-| ↳ [Admin](projets/praxora-webbuilder/administration.md)               | the client interface: menu by intent, publishing item by item      |
-| ↳ [Client journey](projets/praxora-webbuilder/parcours-client.md)     | from first call to live site: online acceptance, mock-up, go-live  |
-| ↳ [Site features](projets/praxora-webbuilder/fonctions-des-sites.md)  | payment, booking, background video, reviews, service area          |
-| [praxora-compta](projets/praxora-compta/)                             | bookkeeping and e-invoicing for micro-entrepreneurs (study paused) |
-| [Working with AI](methode/travailler-avec-l-ia.md)                    | method, rules, limits                                              |
-| [Continuous integration and tests](methode/integration-continue.md)   | automated checks, tests, dependencies, deployment                  |
-| [Project management on GitHub](methode/gestion-de-projet-github.md)   | tickets, milestones, priorities, pull requests                     |
-| [Search engines](methode/referencement.md)                            | SEO for a first client site, with no false information online      |
+I am developing a web platform that lets me build websites suited to clients' needs and
+gives them control over their content. Portability, a usable administration interface and
+long-term maintenance guide my choices.
 
-## Coming next
+The [technical review dated 19 December 2026](projets/praxora-webbuilder/README.md#en-chiffres-19-décembre-2026)
+records 13 demo sites, 180 written decisions and approximately 1,500 automated tests.
+The first client sites were live. These figures are a dated snapshot; the review separates
+delivered features from work still in progress.
 
-Every page describes **in the present tense only what exists**, and ends with what is being
-studied or coming soon (« En étude, bientôt »). Pages are updated once it is delivered.
+### Design and engineering
 
-- **praxoraXwebbuilder**: off-site backups, then the standalone export and AI helpers (version 1,
-  January 2027); online shopping cart and buyer accounts (version 2, February 2027).
-- **praxora-compta**: the study resumes once the launch sites are live.
-- **This book**: a small website (GitHub Pages) for easier reading.
+- [Platform design](projets/praxora-webbuilder/conception.md): blocks, records, themes,
+  tenant isolation and export.
+- [Technical choices](projets/praxora-webbuilder/choix-techniques.md): TypeScript, Next.js,
+  PostgreSQL and alternatives considered.
+- [Commented examples](projets/praxora-webbuilder/exemples/): excerpts previously selected
+  for this public portfolio.
+
+### Product and user experience
+
+- [Administration](projets/praxora-webbuilder/administration.md): client interface,
+  navigation and content publishing.
+- [Client journey](projets/praxora-webbuilder/parcours-client.md): from initial contact to
+  go-live.
+- [Site features](projets/praxora-webbuilder/fonctions-des-sites.md): payments, booking,
+  video, reviews and service areas.
+- [Shops](projets/praxora-webbuilder/commerces.md): pickup orders and filterable shops.
+- [Search engine optimisation](methode/referencement.md): lessons from a first client site.
+
+### Quality and delivery
+
+- [Continuous integration and tests](methode/integration-continue.md): automated checks,
+  tests and deployment; [dependency maintenance with Dependabot](methode/integration-continue.md#les-dépendances).
+- [Project management on GitHub](methode/gestion-de-projet-github.md): issues, milestones,
+  priorities, decisions and pull requests.
+- [Working with AI](methode/travailler-avec-l-ia.md): rules, validation and critical review.
+
+### The Praxora venture
+
+- [About Praxora](praxora/): the business project and its principles.
+- [Brand](praxora/marque.md): from name to visual identity.
+- [praxora.fr](https://www.praxora.fr): the client-facing website.
+
+## Other projects
+
+- [Adelarts](projets/adelarts/) — **in development**: Python-based image processing and
+  printable paint-by-number sheets, exploring the intersection of software and art.
+- [praxora-compta](projets/praxora-compta/) — bookkeeping and electronic invoicing research
+  for independent professionals (paused).
 
 ## Contact
 
-Through GitHub ([romainPerso](https://github.com/romainPerso)) or the
-[www.praxora.fr](https://www.praxora.fr) website.
+I am open to senior development opportunities, permanent or fixed-term employment and
+freelance assignments, both in France and internationally.
+
+[LinkedIn](https://www.linkedin.com/in/rmoussac/) · [GitHub](https://github.com/romainPerso) ·
+[Praxora](https://www.praxora.fr).
+
+## Coming next
+
+Further lessons will be documented as features are delivered. The web platform's roadmap is
+described in its [case study](projets/praxora-webbuilder/). A GitHub Pages site for easier
+reading remains under consideration.
+
+Detailed case studies are written in French, with an English summary on each page.
 
 ---
 
-_As of 19 December 2026. Texts and excerpts © Romain Moussac, all rights reserved: free to read,
-reuse on request._
+_Homepage updated 24 December 2026; case studies specify their own review date.
+Texts and excerpts © Romain Moussac, all rights reserved: free to read, reuse on request._

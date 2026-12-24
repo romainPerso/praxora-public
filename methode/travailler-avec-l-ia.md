@@ -9,9 +9,10 @@
 > documents) goes once through a "humanizer" skill that removes AI writing tics, without changing
 > any fact. Two later habits: the AI tests the admin interface it built by actually using it to
 > build a real client site, then reports what got in the way; and big audits get a second opinion
-> from another AI (ChatGPT), each critiquing the other's conclusions.
+> from another AI (ChatGPT), each critiquing the other's conclusions. ChatGPT also helps
+> shape the public portfolio and its editorial presentation, with changes reviewed before merging.
 
-_État au 19 décembre 2026._
+_État technique au 19 décembre 2026 ; collaboration éditoriale mise à jour le 24 décembre 2026._
 
 ## Le principe
 
@@ -79,10 +80,12 @@ montage, on corrige l'outil plutôt que de bricoler le contenu pour le masquer.
 
 ## Un second regard, venu d'une autre IA
 
-Je travaille aussi avec ChatGPT, mais pas sur le code. Il n'a accès ni à GitHub ni à mes dépôts,
-et je tiens à ce que cela reste ainsi. Je lui transmets les rapports de Claude pour qu'il les
-critique, avec un regard moins technique, plus proche du métier. J'attends de lui une critique
-franche, pas une approbation de principe.
+Claude reste mon interlocuteur principal pour la conception technique et la réalisation des
+projets. ChatGPT m'accompagne sur le cadrage produit, la critique des choix et la présentation
+de mon travail. Je lui confie également la préparation de modifications de ce book public,
+par ticket et pull request, sans publication de sources internes. J'attends des deux assistants
+une critique franche, pas une approbation de principe. Je reste responsable des décisions et des
+fusions.
 
 Le cas le plus net est l'audit de l'intégration continue, fin novembre : Claude l'a mené en
 lecture seule, ChatGPT l'a contre-audité, et chacun a critiqué les conclusions de l'autre. Une
